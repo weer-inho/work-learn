@@ -1,0 +1,19 @@
+{
+  "name": "work-learn",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/clean-dist.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@php-wasm/universal": "^3.1.54",
+    "@php-wasm/web": "^3.1.54"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4",
+    "vite-plugin-pwa": "^2.0.0"
+  },
+  "private": true,
+  "type": "module"
+}
