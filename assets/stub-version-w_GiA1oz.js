@@ -1,0 +1,1 @@
+async function e(){throw Error(`Эта версия PHP не включена в приложение`)}async function t(){throw Error(`intl недоступен`)}export{t as getIntlExtensionPath,e as getPHPLoaderModule};

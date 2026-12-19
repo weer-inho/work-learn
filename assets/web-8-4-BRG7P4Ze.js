@@ -1,0 +1,1 @@
+import{t as e}from"./php-worker-DGnXonaY.js";async function t(){return await e()?await import(`./php_8_4-CYxVwVqz.js`):await import(`./php_8_4-CL-k7yG5.js`)}async function n(){return await e()?(await import(`./intl-C-B1tE5j.js`)).default:(await import(`./intl-CAAgbhC5.js`)).default}export{n as getIntlExtensionPath,t as getPHPLoaderModule};

@@ -1,0 +1,1 @@
+var e=new URL(`intl-ZuZnBC_c.so`,import.meta.url).href;export{e as default};

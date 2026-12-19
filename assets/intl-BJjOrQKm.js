@@ -1,0 +1,1 @@
+var e=new URL(`intl-DIoDy_DE.so`,import.meta.url).href;export{e as default};
