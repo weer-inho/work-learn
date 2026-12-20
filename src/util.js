@@ -6,7 +6,7 @@ export function esc(s) {
     .replace(/"/g, '&quot;');
 }
 
-function inline(s) {
+export function inline(s) {
   return esc(s)
     .replace(/`([^`]+)`/g, '<code>$1</code>')
     .replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')

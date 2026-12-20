@@ -1,4 +1,4 @@
-import { esc, md, highlight, shuffle, norm, toast } from './util.js';
+import { esc, md, highlight, shuffle, norm, toast, inline } from './util.js';
 import { state, record, togglePc } from './store.js';
 import { runPhp } from './php.js';
 import { codeEditor, bindEditor } from './editor.js';
@@ -79,7 +79,7 @@ function optionsUi(body, t, st, finish, multi = false) {
   const head = idx.filter((i) => t.options[i] !== 'не знаю');
   const order = (t.keepOrder ? head : shuffle(head, st.seed)).concat(tail);
   body.innerHTML = `${t.code ? codeBlock(t.code) : ''}
-    <div class="opts">${order.map((i) => `<button class="opt" data-i="${i}">${t.mono ? `<code>${esc(t.options[i])}</code>` : esc(t.options[i])}</button>`).join('')}</div>
+    <div class="opts">${order.map((i) => `<button class="opt" data-i="${i}">${t.mono ? `<code>${esc(t.options[i])}</code>` : inline(t.options[i])}</button>`).join('')}</div>
     ${multi ? '<button class="btn primary check">Проверить</button>' : ''}`;
   const btns = [...body.querySelectorAll('.opt')];
   if (!multi) {
